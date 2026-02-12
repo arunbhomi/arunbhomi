@@ -1,5 +1,8 @@
 ## Hi there 👋
 
+## Languages & Tools
+[![My Skills](https://skillicons.dev/icons?i=python,js,html,css,git,qgis)](https://skillicons.dev)
+
 <!--
 **arunbhomi/arunbhomi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
