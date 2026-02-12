@@ -1,19 +1,52 @@
-## Hi there 👋
+# Hi 👋 I'm Arun Kumar Bhomi....
 
-## Languages & Tools
-[![My Skills](https://skillicons.dev/icons?i=python,js,html,css,git,qgis)](https://skillicons.dev)
+🎓 Geomatics Engineer | GIS Analyst | Remote Sensing Enthusiast  
+📍 Kathmandu, Nepal  
+🗺 Working on GIS, Mapping, Urban Data & Spatial Analysis  
 
-<!--
-**arunbhomi/arunbhomi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## 🚀 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🏙 Working on GIS applications for Kathmandu Metropolitan City
+- 🛰 Interested in UAV mapping & automated feature digitization
+- 🌏 Active in OpenStreetMap & geospatial research
+- 📊 Focused on spatial data analysis & urban systems
+- 📄 Published research in national & international conferences
+
+---
+
+## 💻 Languages & Tools
+
+[![My Skills](https://skillicons.dev/icons?i=python,js,html,css,git,github)](https://skillicons.dev)
+
+### 🗺 GIS & Mapping Tools
+- QGIS
+- ArcGIS Pro
+- Google Earth Engine
+- AutoCAD Map
+- PostGIS
+- Leaflet
+- OpenStreetMap
+
+---
+
+## 📌 Current Interests
+
+- Automated GIS workflows
+- AI/ML in geospatial analysis
+- Urban mapping & smart city systems
+- Drone/UAV image processing
+- Web GIS development
+
+---
+
+## 📫 Connect With Me
+
+- GitHub: https://github.com/arunbhomi
+- LinkedIn: https://www.linkedin.com/in/arun-bhomi/
+- Email: arunbhomi12345@gmail.com
+
+---
+
+⭐ *“Mapping the world, one dataset at a time.”*
