@@ -38,6 +38,7 @@
 - Urban mapping & smart city systems
 - Drone/UAV image processing
 - Web GIS development
+- Climate Change and Environment Monitoring
 
 ---
 
