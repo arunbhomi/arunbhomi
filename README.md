@@ -18,7 +18,7 @@
 
 ## 💻 Languages & Tools
 
-[![My Skills](https://skillicons.dev/icons?i=python,js,html,css,git,github)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=python,js,html,css,java,git,github)](https://skillicons.dev)
 
 ### 🗺 GIS & Mapping Tools
 - QGIS
